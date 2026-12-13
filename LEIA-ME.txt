@@ -1,0 +1,1 @@
+Publique todos os arquivos desta pasta juntos em uma hospedagem HTTPS estática, como GitHub Pages. Abra o endereço publicado no Safari do iPhone, toque em Compartilhar > Adicionar à Tela de Início > Adicionar. Abra uma vez com internet para armazenar os arquivos. A fonte cursiva depende do aparelho. Não testado em iPhone físico.
